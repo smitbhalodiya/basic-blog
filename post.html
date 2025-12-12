@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post - My Basic Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="site-header">
+            <div class="logo">MyBlog.</div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="admin.html">New Post</a>
+            </nav>
+        </header>
+
+        <main id="post-container">
+            <div class="back-btn-container">
+                <a href="index.html" class="btn btn-outline">← Back to Home</a>
+            </div>
+
+            <article class="post-detail">
+                <header class="post-header">
+                    <span id="post-date" class="blog-meta"></span>
+                    <h1 id="post-title" style="margin-bottom: 0;"></h1>
+                </header>
+
+                <div id="post-content" class="post-content">
+                    <!-- Content loaded via JS -->
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

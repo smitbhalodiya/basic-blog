@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Basic Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="site-header">
+            <div class="logo">MyBlog.</div>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="admin.html">New Post</a>
+            </nav>
+        </header>
+
+        <main>
+            <div class="hero" style="margin-bottom: 3rem;">
+                <h1>Welcome to my blog</h1>
+                <p style="font-size: 1.2rem;">Thoughts, stories, and ideas.</p>
+            </div>
+
+            <div id="post-list" class="blog-list">
+                <!-- Posts will be loaded here by JavaScript -->
+                <div style="text-align: center; color: var(--text-muted);">Loading posts...</div>
+            </div>
+        </main>
+
+        <footer style="margin-top: 4rem; text-align: center; color: var(--text-muted); padding: 2rem 0; border-top: 1px solid var(--border-color);">
+            <p>&copy; 2024 My Basic Blog</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
